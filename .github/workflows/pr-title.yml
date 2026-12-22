@@ -1,0 +1,9 @@
+name: PR title
+on:
+  pull_request:
+permissions: {}
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Title is ${{ github.event.pull_request.title }}"
